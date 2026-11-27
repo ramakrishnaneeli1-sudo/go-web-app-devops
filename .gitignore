@@ -20,3 +20,7 @@
 # Go workspace file
 go.work
 go.work.sum
+awscliv2.zip
+k8s/manifests/eksctl
+# AWS CLI installation files
+/aws/dist/
