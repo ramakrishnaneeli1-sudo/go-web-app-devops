@@ -43,7 +43,7 @@ jobs:
       - name: Run golangci-lint
         uses: golangci/golangci-lint-action@v6
         with:
-          version: v1.57.2
+          version: v1.64.8
   push:
     runs-on: ubuntu-latest
 
@@ -97,8 +97,12 @@ jobs:
           git add helm/go-web-app-chart/values.yaml
           git commit -m "Update tag in Helm chart"
 
+
+i
+awscliv2.zip
+k8s/manifests/eksctl
           git pull --rebase origin main
-          git push origin main
+          git push origin main 
 
 
 
