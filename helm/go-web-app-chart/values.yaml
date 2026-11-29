@@ -8,7 +8,7 @@ image:
   repository: neelirama/go-web-app
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "46236549545"
+  tag: "46254375855"
 
 ingress:
   enabled: false
